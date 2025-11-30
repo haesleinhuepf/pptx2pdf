@@ -104,4 +104,6 @@ Failed conversions: 0
 
 ## License
 
-This script is provided as-is for personal and commercial use.
+This project is licensed under the **BSD 3-Clause License**.
+
+See the `LICENSE` file for the full text.
